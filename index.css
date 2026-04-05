@@ -1,0 +1,6709 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.body6
+{
+    background: linear-gradient(500deg,#094390 ,#3DB14A);
+    min-height: 100vh;
+    color: white;
+}
+/*  Page 1 (الصفحة الرئيسية) */
+/* start */
+.contener1{
+    position: relative;
+}
+.contener1 .imges1  {
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+}
+.contener1 .imges1 img {
+    width: 210px;
+    border: 6px solid black;
+    border-radius: 50px 0;
+   
+}
+.contener1 .content {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0px 0 0 0;
+    gap: 8px;
+}
+.contener1 .header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener1 .header h1{
+    background: linear-gradient(0deg,#094390 ,#3DB14A);
+    box-shadow: 5px 5px 8px black;
+    padding: 25px;
+    border-radius: 10px;
+    color: black;
+    font-size: 45px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener1 .header h1 span{
+    color: white;
+}
+.contener1 .header h2{
+    font-size: 32px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener1 .content .service{
+    padding: 30px;
+    
+}
+.contener1 .content .service ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+}
+.contener1 .content .service ul li:hover{
+font-size: 35px;
+transition: 0.5s;
+}
+.contener1 .content .service ul li{
+    font-size: 23px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:bold;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px black;
+    transition: 0.2s;
+}
+.contener1 .content .service ul li:nth-of-type(1):hover
+{
+    background: linear-gradient(50deg,#3DB14A,#094390);
+}
+.contener1 .content .service ul li:nth-of-type(2)
+{
+    background: linear-gradient(50deg,#094390,#3DB14A);
+}
+.contener1 .content .service ul li:nth-of-type(3)
+{
+    background: linear-gradient(50deg,#3DB14A,#094390);
+}
+.contener1 .btn-demo-real
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.contener1 .btn-demo-real button
+{
+    padding: 18px;
+    border: none;
+    border-radius: 20px 0;
+    font-size: 17px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    cursor:pointer;
+}
+.contener1 .btn-demo-real button:nth-of-type(1)
+{
+    background-color: #094390;
+    color: white;
+}
+
+.contener1 .btn-demo-real button
+{
+    background-color: black;
+    color: white;
+    border: 3px solid white;
+}
+    .contener1 .btn-demo-real button:hover{
+        font-size: 19px;
+        transition: 0.5s;
+    }
+
+#pass_all
+{
+    display: none;
+}
+#password {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    text-align: center;
+    color: white;
+}
+
+.pass-inp {
+    width: 350px;
+    padding: 35px;
+    border-radius: 20px;
+    background: linear-gradient(145deg,#0f0f0f,#1b1b1b);
+    box-shadow: 
+        0 0 20px rgba(0,255,150,0.4),
+        0 0 40px rgba(0,255,150,0.2);
+    text-align: center;
+    color: white;
+    animation: popup 0.4s ease;
+}
+.pass-inp h2 {
+    margin-bottom: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.input-box input::placeholder {color: white;
+font-family: 'Courier New', Courier, monospace;
+    font-weight: 800;
+}
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    outline: none;
+    font-size: 16px;
+    background: #111;
+    transition: 0.3s;
+    text-align: center;
+    color: white;
+}
+
+.input-box input:focus {
+    border-color: #00ff99;
+    box-shadow: 0 0 10px #00ff99;
+}
+
+.pass-inp button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    background: linear-gradient(90deg,#00ff99,#00ccff);
+    transition: 0.3s;
+}
+
+.pass-inp button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+@keyframes popup {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#pass2_all
+{display: none;
+}
+#password2 {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    text-align: center;
+    color: white;
+    display: none;
+}
+
+.pass2-inp {
+    width: 350px;
+    padding: 35px;
+    border-radius: 20px;
+    background: linear-gradient(145deg,#0f0f0f,#1b1b1b);
+    box-shadow: 
+        0 0 20px rgba(0,255,150,0.4),
+        0 0 40px rgba(0,255,150,0.2);
+    text-align: center;
+    color: white;
+    animation: popup2 0.4s ease;
+}
+.pass2-inp h1 {
+    margin-bottom: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.pass2-inp h3 {
+    margin-bottom: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.pass2-inp h2 {
+    margin-bottom: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background-color: white;
+    color: black;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.input2-box input::placeholder {color: white;
+font-family: 'Courier New', Courier, monospace;
+    font-weight: 800;
+}
+.input2-box input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    outline: none;
+    font-size: 16px;
+    background: #111;
+    transition: 0.3s;
+    text-align: center;
+    color: white;
+    border: 2px solid white;
+}
+
+.input2-box input:focus {
+    border-color: #00ff99;
+    box-shadow: 0 0 10px #00ff99;
+}
+
+.pass2-inp button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    background: linear-gradient(90deg,#00ff99,#00ccff);
+    transition: 0.3s;
+}
+
+.pass2-inp button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+@keyframes popup2 {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* aleart-box */
+/* البوكس نفسه */
+.alert-box .alert22,
+.alert-box .alert-btn-page1,
+.alert-box .conect {
+    z-index: 2;
+}
+
+.alert-box {
+    width: 550px;
+    padding: 35px 30px;
+    border-radius: 25px;
+    text-align: center;
+    background: linear-gradient(145deg,#0f2027,#203a43,#2c5364);
+    color: white;
+    box-shadow: 
+        0 20px 40px rgba(0,0,0,0.6),
+        0 0 25px rgba(0,255,200,0.4);
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid white;
+    opacity: 0;           
+    pointer-events: none;  
+    transition: opacity 1.5s ease;  
+}
+
+.alert-box.show {
+    opacity: 1;
+    pointer-events: auto; 
+}
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-50px); /* من فوق ينزل تدريجي */
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0); /* يصل للمكان الطبيعي */
+    }
+}
+
+.alert22
+{
+flex-direction: column;
+display: flex;
+gap: 20px;
+}
+
+/* النص الرئيسي */
+.alert22 span:first-child {
+    font-size: 28px;
+    font-weight: bold;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+}
+
+/* النص الثاني */
+.alert22 span:last-child {
+    font-size: 25px;
+    opacity: 0.85;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+/* الزر */
+.alert-btn-page1 button {
+    margin-top: 25px;
+    padding: 12px 35px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    color: #111;
+    transition: 0.3s;
+    outline: none;
+    border: 3px solid black;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.alert-btn-page1 button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #00f5a0;
+}
+
+/* الواتساب */
+.conect {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    font-size: 15px;
+    padding: 3px 5;
+    border-radius: 5px;
+    background-color: #000;
+    border: 2px solid white;
+}
+
+.conect a {
+    color: #25d366;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.conect a:hover {
+   background-color:#25d366 ;
+    color: black;
+     padding: 4px 8px;
+    border-radius: 5px;
+    text-decoration: underline;
+}
+.conect span
+{
+    font-size: 18px;
+font-family:'Courier New', Courier, monospace;
+}
+
+
+ /* alert 2 */
+.alert-box2 {
+    background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 550px;
+    padding: 20px 30px;
+    border-radius: 25px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    border: 2px solid white;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    font-family: 'Courier New', Courier, monospace;
+    opacity: 0;           /* مخفي بالبداية */
+    pointer-events: none;  /* لا يمكن التفاعل مع العناصر قبل الظهور */
+    transition: opacity 1s ease;  /* تدريجي */
+}
+
+/* class لتشغيل الظهور تدريجي */
+.alert-box2.show {
+    opacity: 1;
+    pointer-events: auto; /* بعد الظهور يمكن التفاعل */
+}
+
+/* حركة الانزلاق من فوق */
+@keyframes slideDown {
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }    
+}
+.alert22
+{
+flex-direction: column;
+display: flex;
+gap: 20px;
+}
+
+/* النص الرئيسي */
+.alert22 span:first-child {
+    font-size: 28px;
+    font-weight: bold;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+}
+
+/* النص الثاني */
+.alert22 span:last-child {
+    font-size: 25px;
+    opacity: 0.85;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+/* الزر */
+.alert-btn-page1 button {
+    margin-top: 25px;
+    padding: 12px 35px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    color: #111;
+    transition: 0.3s;
+    outline: none;
+    border: 3px solid black;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.alert-btn-page1 button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #00f5a0;
+}
+
+
+/* الواتساب */
+.conect2 {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    font-size: 15px;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #000;
+}
+
+.conect2 a {
+    color: #25d366;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.conect2 a:hover {
+   background-color:#25d366 ;
+    color: black;
+     padding: 4px 8px;
+    border-radius: 5px;
+    text-decoration: underline;
+}
+.conect2 span
+{
+    font-size: 18px;
+font-family:'Courier New', Courier, monospace;
+}
+
+
+
+
+
+
+
+
+
+
+/* end */
+/* media screen */
+
+/* media start */
+/* 552 */
+@media (max-width:552px) {
+.contener1 .header h1{
+    background: linear-gradient(0deg,#094390 ,#3DB14A);
+    box-shadow: 5px 5px 8px black;
+    padding: 10px ;
+    border-radius: 10px;
+    color: black;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.alert-box {
+    width:400px;
+    padding: 35px 30px;
+    border-radius: 25px;
+    text-align: center;
+    background: linear-gradient(145deg,#0f2027,#203a43,#2c5364);
+    color: white;
+    box-shadow: 
+        0 20px 40px rgba(0,0,0,0.6),
+        0 0 25px rgba(0,255,200,0.4);
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid white;
+    opacity: 0;           
+    pointer-events: none;  
+    transition: opacity 1.5s ease;  
+}
+
+.alert-box.show {
+    opacity: 1;
+    pointer-events: auto; 
+}
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-50px); /* من فوق ينزل تدريجي */
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0); /* يصل للمكان الطبيعي */
+    }
+}
+
+.alert22
+{
+flex-direction: column;
+display: flex;
+gap: 20px;
+}
+
+/* النص الرئيسي */
+.alert22 span:first-child {
+    font-size: 28px;
+    font-weight: bold;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+}
+
+/* النص الثاني */
+.alert22 span:last-child {
+    font-size: 25px;
+    opacity: 0.85;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+/* الزر */
+.alert-btn-page1 button {
+    margin-top: 25px;
+    padding: 12px 35px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    color: #111;
+    transition: 0.3s;
+    outline: none;
+    border: 3px solid black;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.alert-btn-page1 button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #00f5a0;
+}
+
+/* الواتساب */
+.conect {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    font-size: 15px;
+    background-color: black;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.conect a {
+    color: #25d366;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.conect a:hover {
+   background-color:#25d366 ;
+    color: black;
+     padding: 4px 8px;
+    border-radius: 5px;
+    text-decoration: underline;
+}
+    .conect span
+    {
+        font-size: 18px;
+    font-family:'Courier New', Courier, monospace;
+    ;
+    }
+
+
+
+
+
+.alert-box2 {
+    width:400px;
+}
+    .conect span
+    {
+        font-size: 14px;
+    font-family:'Courier New', Courier, monospace;
+    }
+}
+
+/* 450 */
+@media (max-width:450px) {
+ 
+.contener1 .header h1{
+    background: linear-gradient(0deg,#094390 ,#3DB14A);
+    box-shadow: 5px 5px 8px black;
+    padding: 10px ;
+    border-radius: 10px;
+    color: black;
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.contener1 .header h1 span{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener1 .header h2{
+    font-size: 28px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener1 .content .service{
+    padding: 25px;
+    
+}
+.contener1 .content .service ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+}
+.contener1 .content .service ul li{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:bold;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px black;
+}
+
+.contener1 .btn-demo-real button
+{
+    padding: 15px;
+    font-size: 13px;
+}
+
+.contener1 .alert-box {
+    width: 350px;
+    padding: 35px 30px;
+    border-radius: 25px;
+    text-align: center;
+    background: linear-gradient(145deg,#0f2027,#203a43,#2c5364);
+    color: white;
+    box-shadow: 
+        0 20px 40px rgba(0,0,0,0.6),
+        0 0 25px rgba(0,255,200,0.4);
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid white;
+    opacity: 0;           
+    pointer-events: none;  
+    transition: opacity 1.5s ease;  
+}
+
+.alert-box.show {
+    opacity: 1;
+    pointer-events: auto; 
+}
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-50px); /* من فوق ينزل تدريجي */
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0); /* يصل للمكان الطبيعي */
+    }
+}
+
+.alert22
+{
+flex-direction: column;
+display: flex;
+gap: 20px;
+}
+
+/* النص الرئيسي */
+.alert22 span:first-child {
+    font-size: 20px;
+    font-weight: bold;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+}
+
+/* النص الثاني */
+.alert22 span:last-child {
+    font-size: 25px;
+    opacity: 0.85;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+/* الزر */
+.alert-btn-page1 button {
+    margin-top: 25px;
+    padding: 8px 20px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    color: #111;
+    transition: 0.3s;
+    outline: none;
+    border: 3px solid black;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.alert-btn-page1 button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #00f5a0;
+}
+
+/* الواتساب */
+.conect {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    font-size: 12px;
+    background-color:black ;
+    padding: 5px ;
+    border-radius: 5px;
+}
+
+.conect a {
+    color: #25d366;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.conect a:hover {
+   background-color:#25d366 ;
+    color: black;
+     padding: 4px 8px;
+    border-radius: 5px;
+    text-decoration: underline;
+}
+    .conect span
+    {
+        font-size: 10px;
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+
+.contener1 .alert-box2 {
+    background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 150px;
+    padding: 20px 30px;
+    border-radius: 25px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    border: 2px solid white;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    font-family: 'Courier New', Courier, monospace;
+    opacity: 0;           /* مخفي بالبداية */
+    pointer-events: none;  /* لا يمكن التفاعل مع العناصر قبل الظهور */
+    transition: opacity 1s ease;  /* تدريجي */
+}
+
+/* class لتشغيل الظهور تدريجي */
+.alert-box2.show {
+    opacity: 1;
+    pointer-events: auto; /* بعد الظهور يمكن التفاعل */
+}
+
+/* حركة الانزلاق من فوق */
+@keyframes slideDown {
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }    
+}
+.alert22
+{
+flex-direction: column;
+display: flex;
+gap: 20px;
+}
+
+/* النص الرئيسي */
+.alert22 span:first-child {
+    font-size: 28px;
+    font-weight: bold;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+}
+
+/* النص الثاني */
+.alert22 span:last-child {
+    font-size: 25px;
+    opacity: 0.85;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+/* الزر */
+.alert-btn-page1 button {
+    margin-top: 25px;
+    padding: 12px 35px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    color: #111;
+    transition: 0.3s;
+    outline: none;
+    border: 3px solid black;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.alert-btn-page1 button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #00f5a0;
+}
+
+
+/* الواتساب */
+.conect2 {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    font-size: 15px;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #000;
+}
+
+.conect2 a {
+    color: #25d366;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.conect2 a:hover {
+   background-color:#25d366 ;
+    color: black;
+     padding: 4px 8px;
+    border-radius: 5px;
+    text-decoration: underline;
+}
+.conect2 span
+{
+    font-size: 18px;
+font-family:'Courier New', Courier, monospace;
+}
+
+
+
+
+
+
+    
+}
+
+/* 375 */
+@media (max-width:375px) {
+
+
+
+ .contener1 .alert-box {
+    width: 300px;
+    padding: 35px 30px;
+    border-radius: 25px;
+    text-align: center;
+    background: linear-gradient(145deg,#0f2027,#203a43,#2c5364);
+    color: white;
+    box-shadow: 
+        0 20px 40px rgba(0,0,0,0.6),
+        0 0 25px rgba(0,255,200,0.4);
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid white;
+    opacity: 0;           
+    pointer-events: none;  
+    transition: opacity 1.5s ease;  
+}
+
+.alert-box.show {
+    opacity: 1;
+    pointer-events: auto; 
+}
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-50px); /* من فوق ينزل تدريجي */
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0); /* يصل للمكان الطبيعي */
+    }
+}
+
+.alert22
+{
+flex-direction: column;
+display: flex;
+gap: 20px;
+}
+
+/* النص الرئيسي */
+.alert22 span:first-child {
+    font-size: 24px;
+    font-weight: bold;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+}
+
+/* النص الثاني */
+.alert22 span:last-child {
+    font-size: 25px;
+    opacity: 0.85;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+/* الزر */
+.alert-btn-page1 button {
+    margin-top: 25px;
+    padding: 8px 20px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    background: linear-gradient(90deg,#00f5a0,#00d9f5);
+    color: #111;
+    transition: 0.3s;
+    outline: none;
+    border: 3px solid black;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.alert-btn-page1 button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #00f5a0;
+}
+
+/* الواتساب */
+.conect {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    font-size: 12px;
+    background-color: black;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.conect a {
+    color: #25d366;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.conect a:hover {
+   background-color:#25d366 ;
+    color: black;
+     padding: 4px 8px;
+    border-radius: 5px;
+    text-decoration: underline;
+}
+    .conect span
+    {
+        font-size: 15px;
+    font-family:'Courier New', Courier, monospace;
+    ;
+    }
+
+
+
+
+.contener1 .header h1{
+    background: linear-gradient(0deg,#094390 ,#3DB14A);
+    box-shadow: 5px 5px 8px black;
+    padding: 8px ;
+    border-radius: 10px;
+    color: black;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.contener1 .header h1 span{
+    color: white;
+}
+.contener1 .header h2{
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener1 .content .service{
+    padding: 20px;
+    
+}
+.contener1 .content .service ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+}
+.contener1 .content .service ul li{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:bold;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px black;
+}
+
+.contener1 .btn-demo-real button
+{
+    padding: 12px;
+    font-size: 11px;
+}
+
+
+}
+/* media end */
+/* **************************************************** */
+/* page 2 */
+/* start */
+.contener2{}
+/* header */
+.contener2 .header2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contener2 .header2 h1{
+    font-family: 'Courier New', Courier, monospace;
+    background: linear-gradient(500deg,#3DB14A,#094390);
+    padding: 20px 100px;
+    border-radius: 10px;
+    color: black;
+    box-shadow: 5px 5px 8px black;
+    margin-top: 85px;
+}
+/* Navbar */
+
+
+/* icon-bars */
+
+/* Table 1 */
+.contener2 .table1{
+    overflow-x:auto;
+    width: 95%;
+    margin: auto;
+}
+.contener2 .table1  table {width: 100%;
+box-sizing: border-box;
+}
+.contener2 .table1  table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #0a0a1a;
+    color: white;
+    font-size: 17px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 10px;
+    border: 3px solid white;
+    margin-top: 50px;
+
+}
+.contener2 .table1  table thead th{
+    border-bottom: 2px solid #ffffff33; 
+    color: white;
+    padding: 3px;
+    border-bottom: 1px solid white;
+    border-left: 1px solid white;
+}
+
+.contener2 .table1  table tbody tr td{
+    padding: 5px 0px;
+    border-bottom: 1px solid white;
+    border-left: 1px solid white;
+}
+.contener2 .table1  table tbody tr td input{
+    padding: 5px 0px;
+    border: none;
+    margin: 3px 2px;
+    border-radius: 3px;
+    outline:none;
+    color: black;
+    text-align: center;
+    width: 130px;
+}
+.contener2 .table1  table tbody tr td input::placeholder{
+    text-align: center;
+    font-size: 17px;
+    color: black;
+    cursor: vertical-text;
+}
+#delete {
+  background: transparent;
+  border: 1px solid red;
+  color: white;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.5s;
+  font-size: 16px;
+  margin: 5px;
+}
+#delete:hover {
+  background: red;
+  color: white;
+}
+#update {
+  background: transparent;
+  border: 1px solid green;
+  color: white;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.5s;
+  font-size: 16px;
+  margin: 5px;
+}
+#update:hover {
+  background: forestgreen;
+  color: white;
+}
+/*  btn-add-save */
+.contener2 .btn-add-save
+{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin:30px 0;
+}
+
+.btn-add-save button{
+padding: 10px 50px;    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    letter-spacing:1px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: 3px solid white;
+}
+
+.save{
+    background:linear-gradient(45deg,#000,#2c2c2c);
+    color:white;
+}
+
+.save:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.4);
+}
+.printall{
+    background:linear-gradient(45deg,orange,#2c2c2c);
+    color:white;
+    background-color: red;
+}
+.printall:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.4);
+}
+
+.add{
+    background:linear-gradient(45deg,#1e4fa3,#2e7df6);
+    color:white;
+}
+.add:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+
+
+#number
+{
+    color: white;
+    font-size: 15px;
+}
+/* alert */
+.alert
+{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    text-align: center;
+    color: white;
+    display: none;
+}
+.massege_alert 
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    background-color: rgb(106, 3, 3);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 20%;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 25px;
+    left:50%;
+    transform: translateX(-50%);
+    padding: 20px 100px;
+    z-index: 1000;
+    border-radius: 8px;
+    border: 2px solid white;
+}
+.alert span
+{
+    padding: 8px 20px;
+    color: white;
+    border-radius: 5px;
+}
+.alert h3
+{
+    padding: 10px 0;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+}
+.btn-alert button
+{
+     padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(123, 3, 3);
+    color: white;
+    transition: 0.2s;
+    font-size: 17px;
+}
+.btn-alert button:hover{
+    font-size: 20px;
+    transition: 0.5s;
+    background-color: white;
+    color: black;
+}
+
+
+
+.search-ahd
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-ahd input
+{
+    width: 600px;
+    padding: 8px 0;
+    text-align: center;
+    color: white;
+    background-color: #000;
+    border-radius: 8px;
+    border: 2px solid white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+}
+
+.alert5
+{
+    border: 3px solid white;
+}
+.alert5 h2
+{
+    border: 2px solid white;
+}
+
+/* end */
+
+
+/* media page 2 */
+
+/* start */
+/* 1024 */
+@media (max-width:1024px) {
+
+/* 
+/* btn save and add */
+.contener2 .btn-add-save
+{
+    left: 40%;
+}
+/* navbar */
+
+
+
+/* table */
+.contener2 .table1  table {
+    width: 95%;
+}
+.contener2 .table1 table input{
+    width: 100%;
+    padding: 0px;
+    font-size: 15px;
+}
+.contener2 .table1  table thead th input{
+    padding: 8px 0px;
+    border: none;
+    border-radius: 5px 10px 5px 10px;
+    outline:none;
+    color: black;
+    text-align: center;
+}
+
+.contener2 .table1  table thead th{
+    border-bottom: 2px solid white; 
+    padding: 6px;
+}
+
+
+.contener2 .table1  table tbody tr td{
+    border-bottom: 2px solid gray; 
+
+}
+.contener2 .table1  table tbody tr td input{
+    padding: 6px 8px;
+}
+
+
+.alert
+{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    text-align: center;
+    color: white;
+    display: none;
+}
+.massege_alert 
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    background-color: rgb(106, 3, 3);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 20%;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 25px;
+    left:50%;
+    transform: translateX(-50%);
+    padding: 20px 100px;
+    z-index: 1000;
+    border-radius: 8px;
+    border: 2px solid white;
+}
+.alert span
+{
+    padding: 8px 20px;
+    color: white;
+    border-radius: 5px;
+}
+.alert h3
+{
+    padding: 10px 0;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+}
+.btn-alert button
+{
+     padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(123, 3, 3);
+    color: white;
+    transition: 0.2s;
+    font-size: 17px;
+}
+.btn-alert button:hover{
+    font-size: 20px;
+    transition: 0.5s;
+    background-color: white;
+    color: black;
+}
+
+ .search-ahd input
+{
+    width: 500px;
+}
+}
+/* 768 */
+@media (max-width:768px) {
+    /* header */
+
+.contener2 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 10px ;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener2 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener2 .navbar6 #nav6 .about-me h2
+{
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener2 .navbar6 #nav6  .about-me img
+{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.contener2 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener2 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener2 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 7px;
+    border-radius: 8px;
+    
+}
+
+.contener2 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+.contener2 .alert5
+{
+    width: 400px;
+}
+.contener2 .alert5 span
+{
+    font-size: 20px;
+}
+.contener2 .alert5 button 
+{
+    font-size: 16px;
+    padding: 6px 20px;
+}
+.contener2 .alert5 h2
+{
+    border: 2px solid white;
+    font-size: 18px;
+    padding: 10px;
+}
+
+
+.contener2 .header2 h1{
+    padding: 18px 60px;
+}
+/* btn save and add */
+.contener2 .btn-add-save
+{
+    left: 32%;
+}
+/* navbar */
+
+
+}
+/* 552 */
+@media (    max-width:552px) {
+
+
+    
+.contener2 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener2 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener2 .navbar6 #nav6 .about-me h2
+{
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener2 .navbar6 #nav6 #nav6 .about-me img
+{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.contener2 .navbar6 #nav6 #nav6 .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener2 .navbar6 #nav6 ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.contener2 .navbar6  #nav6 ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 5px;
+    border-radius: 8px;
+    
+}
+
+.contener2 .navbar6 #nav6  ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+
+
+
+    /* header */
+.contener2 .header2 h1{
+    padding: 8px 10px;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+/* btn save and add */
+.contener2 .btn-add-save
+{
+    left: 25%;
+}
+
+.contener2 .table1 table tbody tr td:first-child {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+.contener2 .alert5
+{
+    width: 300px;
+}
+.contener2 .alert5 span
+{
+    font-size: 18px;
+}
+.contener2 .alert5 button 
+{
+    font-size: 14px;
+    padding: 6px 20px;
+}
+.contener2 .alert5 h2
+{
+    border: 2px solid white;
+    font-size: 16px;
+    padding: 7px ;
+}
+
+/* alert */
+.massege_alert 
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    background-color: rgb(106, 3, 3);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 20%;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    left:50%;
+    transform: translateX(-50%);
+    padding: 20px 50px;
+    z-index: 1000;
+    border-radius: 8px;
+    border: 2px solid white;
+    width: 400px;
+}
+.alert span
+{
+    padding: 8px 10px;
+    color: white;
+    border-radius: 5px;
+}
+.alert h3
+{
+    padding: 8px 0;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+}
+.btn-alert button
+{
+     padding: 8px 20px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(123, 3, 3);
+    color: white;
+    transition: 0.2s;
+    font-size: 17px;
+}
+.btn-alert button:hover{
+    font-size: 20px;
+    transition: 0.5s;
+    background-color: white;
+    color: black;
+}
+.contener2 .navbar nav ul .about-me a{
+    bottom: 10%;
+}
+.alert span
+{
+    padding: 3px;
+}
+.alert h3
+{
+    padding: 3px;
+}
+.btn-alert button
+{
+    padding: 8px 20px;
+    font-size: 17px;
+}
+.btn-alert button:hover{
+    font-size: 20px;
+    transition: 0.5s;
+    background: linear-gradient(45deg,#ff3b3b,#b30000);
+}
+.contener2 .table1  table thead th {
+    padding: 5px 5px;
+    font-size: 14px;
+}
+}
+/* 450 */
+@media (max-width:450px) {
+
+
+    
+.contener2 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0px;
+    padding: 10px 0px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener2 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener2 .navbar6 #nav6 .about-me h2
+{
+    font-size: 14px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener2 .navbar6 #nav6 #nav6 .about-me img
+{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.contener2 .navbar6 #nav6 #nav6 .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener2 .navbar6 #nav6 ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.contener2 .navbar6  #nav6 ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener2 .navbar6 #nav6  ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+
+
+
+    /* header */
+.contener2 .header2 h1{
+    padding: 16px 20px;
+    font-size:25px;
+}
+/* btn save and add */
+.contener2 .btn-add-save
+{
+    left: 20%;
+}
+
+.search-ahd input
+{
+    width: 400px;
+}
+.contener2 .btn-add-save
+{
+    margin:30px 0;
+}
+
+.btn-add-save button{
+padding: 10px 30px;    
+    font-size:14px;
+}
+/* navbar */
+
+
+/* table */
+.contener2 .table1  table {
+    width:95%;
+
+}
+.contener2 .table1  table thead th {
+    padding: 5px 5px;
+    font-size: 14px;
+}
+
+.contener2 .table1  table thead th input::placeholder{
+    font-size: 11px;
+}
+.contener2 .table1  table tbody tr td input{
+    padding: 5px 0px;
+    border: none;
+    border-radius: 5px ;
+    outline:none;
+    color: black;
+    text-align: center;
+    box-sizing: border-box;
+}
+.contener2 .table1  table tbody tr td input::placeholder{
+    text-align: center;
+    font-size: 13px;
+    color: black;
+    cursor: vertical-text;
+}
+
+/* alert */
+.massege_alert 
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    background-color: rgb(106, 3, 3);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 20%;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    left:50%;
+    transform: translateX(-50%);
+    padding: 20px 50px;
+    z-index: 1000;
+    border-radius: 8px;
+    border: 2px solid white;
+    width: 300px;
+}
+.alert span
+{
+    padding: 8px 10px;
+    color: white;
+    border-radius: 5px;
+    font-size: 15px;
+}
+.alert h3
+{
+    padding: 8px 0;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+.btn-alert button
+{
+     padding: 8px 20px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(123, 3, 3);
+    color: white;
+    transition: 0.2s;
+    font-size: 15px;
+}
+.btn-alert button:hover{
+    font-size: 20px;
+    transition: 0.5s;
+    background-color: white;
+    color: black;
+}
+/* alert page 1  */
+.alert-box
+{
+    width: 420px;
+    padding: 20px 0px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.alert-box .alert22 span:nth-of-type(1)
+{
+    background-color: white;
+    font-size: 20px;
+    color: black;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+.alert-box .alert22 span:nth-of-type(2)
+{
+    font-size: 20px;
+}
+
+.alert-box .conect 
+{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-family: sans-serif;
+    margin-top: 30px;
+}
+.alert-box .conect span
+{
+    font-size: 15px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+/* alert2 page 1 */
+ .contener1 .alert-box2 {
+     
+     width: 350px;
+    }
+    
+    .contener1 .alert-box2 .conect2 {
+        justify-content: center;
+        display: flex;
+        align-items: center;
+}
+}
+@media (max-width:375px) {
+     .contener1 .alert-box2 {
+     
+     width: 320px;
+    }
+    
+    .contener1 .alert-box2 .conect2 {
+        justify-content: center;
+        display: flex;
+        align-items: center;
+}
+    
+.contener2 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0px;
+    padding: 10px 0px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener2 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener2 .navbar6 #nav6 .about-me h2
+{
+    font-size: 12px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener2 .navbar6 #nav6 #nav6 .about-me img
+{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.contener2 .navbar6 #nav6 #nav6 .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener2 .navbar6 #nav6 ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.contener2 .navbar6  #nav6 ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 8px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 1px;
+    border-radius: 8px;
+    
+}
+
+.contener2 .navbar6 #nav6  ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+    /* header */
+.contener2 .header2 h1{
+    padding: 15px 0px;
+    margin-left: 30px;
+}
+/* btn save and add */
+.contener2 .btn-add-save
+{
+    left: 10%;
+}
+/* table */
+
+.contener2 .table1  table {
+    width: 95%;
+}
+
+.contener2 .table1  table thead th{
+    font-size: 14px;
+}
+.contener2 .table1  table tbody tr td input{
+    padding: 5px 0px;
+    border: none;
+    border-radius: 5px ;
+    outline:none;
+    color: black;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* alert */
+.massege_alert 
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    background-color: rgb(106, 3, 3);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 20%;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    left:50%;
+    transform: translateX(-50%);
+    padding: 20px 50px;
+    z-index: 1000;
+    border-radius: 8px;
+    border: 2px solid white;
+    width: 300px;
+}
+.alert span
+{
+    padding: 8px 10px;
+    color: white;
+    border-radius: 5px;
+    font-size: 15px;
+}
+.alert h3
+{
+    padding: 8px 0;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+.btn-alert button
+{
+     padding: 8px 20px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(123, 3, 3);
+    color: white;
+    transition: 0.2s;
+    font-size: 15px;
+}
+.btn-alert button:hover{
+    font-size: 20px;
+    transition: 0.5s;
+    background-color: white;
+    color: black;
+}
+
+
+/* alert page 1  */
+.alert-box
+{
+    width: 350px;
+    padding: 20px 0px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.alert-box .alert22 span:nth-of-type(1)
+{
+    background-color: white;
+    font-size: 20px;
+    color: black;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+.alert-box .alert22 span:nth-of-type(2)
+{
+    font-size: 20px;
+}
+
+.alert-box .conect 
+{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-family: sans-serif;
+    margin-top: 30px;
+}
+.alert-box .conect span
+{
+    font-size: 10px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+/* alert2 page 1 */
+
+
+}
+/* end  */
+
+/* ******************************************** */
+
+/* page 3 */
+/* start */
+/* .body8
+{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f3e5f5, #e1bee7, #ce93d8);
+} */
+.contener3{
+}
+/* header */
+.contener3 .header2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.contener3 .header2 h1{
+    font-family: 'Courier New', Courier, monospace;
+    background: linear-gradient(500deg,#3DB14A,#094390);
+    padding: 20px 100px;
+    border-radius: 10px;
+    color: black;
+    box-shadow: 5px 5px 8px black;
+    margin-top: 5px;
+    background-color: red;
+    
+}
+/* Navbar */
+
+/* icon-bars  */
+.contener3 .icon-bars button 
+{
+    position: fixed;
+    top: 5px;
+    left: 18px;
+    width: 200px;
+    height: 60px;
+    background: #0F172A;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    color: white;
+    cursor: pointer;
+}
+.contener3 .icon-bars i{
+    font-size: 35px;
+}
+
+
+/* input */
+.contener3  .contener3-input{
+    width: 800px;
+    height: 320px;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 8px black;
+    background-color: rgba(0, 0, 0, 0.500);
+    border: 3px solid white;
+
+    
+}
+.contener3  .contener3-input input
+{
+    padding: 8px 25px;
+    border: none;
+    border: 4px solid black;
+    border-radius: 15px;
+    color: black;
+    font-size: 16px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.708);
+}
+.contener3  .contener3-input input::placeholder
+{
+text-align: center;
+color: black;
+font-family: 'Courier New', Courier, monospace;
+font-weight: bold;
+}
+
+.contener3  .contener3-input .button button
+{
+    width: 200px;
+    height: 30px;
+    font-size: 16px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 3px solid white;
+    
+}
+#search_product
+{
+    width: 700px;
+    background-color: black;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 10px;
+    outline: none;
+    border: 3px solid white;
+}
+#search_product::placeholder
+{
+    color: white;
+    font-size: 17px;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+.contener3-search
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+}
+
+/* table 3 page 3 */
+
+.table3::-webkit-scrollbar {
+    height: 10px;   
+}
+
+/* الخلفية */
+.table3::-webkit-scrollbar-track {
+    background: linear-gradient(90deg,#0f3c5f,#2e8b57);
+}
+
+/* الجزء المتحرك */
+.table3::-webkit-scrollbar-thumb {
+    border-radius: 50px;
+    background-color: black;
+}
+
+.contener3 .table3{
+    /* width: 110%; */
+    margin: auto;
+}
+.contener3  .table3 table 
+{
+    margin: auto;
+    text-align: center;
+    border-collapse:collapse;
+    text-align:center;
+    font-family:'Courier New', Courier, monospace;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-color: #0A0A1A;
+    border: 3px solid white;
+    margin-top: 30px;
+    
+}
+
+.table3 th,
+.table3 td{
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid white;
+    border-left: 1px solid white;
+}
+
+.table3 tbody tr{
+    border-bottom: 1px solid #eee;
+}
+
+/* media */
+/* start */
+/* 992 */
+@media (max-width:992px){
+
+    #search_product{
+        width:450px;
+    }
+
+    .contener3 .contener3-input{
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .contener3 .contener3-input input{
+        width:90%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .contener3 .contener3-input .input1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        
+    }
+    .contener3 .contener3-input .input2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+    }
+
+   
+}
+@media (max-width:768px){
+.contener3 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener3 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener3 .navbar6 #nav6 .about-me h2
+{
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener3 .navbar6 #nav6  .about-me img
+{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.contener3 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener3 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener3 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 10px;
+    border-radius: 8px;
+    
+}
+
+.contener3 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+    .contener3 .header2 h1{
+        padding:20px 70px;
+
+    }
+
+    #search_product{
+        width:500px;
+    }
+
+    .contener3 .contener3-input input{
+        width: 180px;
+    }
+    .table3 th,
+    .table3 td{
+        font-size:14px;
+        padding:8px;
+    }
+.contener3  .contener3-input input::placeholder
+{
+font-family: 'Courier New', Courier, monospace;
+font-weight: bold;
+font-size: 15px;
+}
+}
+
+@media (max-width:552px){
+
+.contener3 .alert5
+{
+    width: 300px;
+}
+.contener3 .alert5 span
+{
+    font-size: 18px;
+}
+.contener3 .alert5 button 
+{
+    font-size: 14px;
+    padding: 6px 20px;
+}
+.contener3 .alert5 h2
+{
+    border: 2px solid white;
+    font-size: 16px;
+    padding: 7px ;
+}
+
+.contener3 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0px;
+    padding: 10px 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener3 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener3 .navbar6 #nav6 .about-me h2
+{
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener3 .navbar6 #nav6  .about-me img
+{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.contener3 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener3 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener3 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener3 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+
+    .contener3 .header2 h1{
+    padding: 20px 30px;
+}
+
+.contener3 .contener3-input{
+        gap:15px;
+        width: 500px;
+}
+.contener3 .contener3-input input{
+    width: 160px;
+}
+.table3 th,
+.table3 td{
+        font-size:13px;
+        padding:6px;
+}
+.contener3  .contener3-input input::placeholder
+{
+}
+.contener3 .table3 {
+    overflow-x: auto;
+}
+
+}
+
+@media (max-width:450px){
+
+    .contener3 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener3 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener3 .navbar6 #nav6 .about-me h2
+{
+    font-size: 12px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener3 .navbar6 #nav6  .about-me img
+{
+     width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.contener3 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener3 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener3 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener3 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+        .contener3 .header2 h1{
+    padding: 15px 10px;
+}
+
+
+
+    .contener3 .contener3-input{
+        width: 400px;
+    }
+    .contener3 .contener3-input input{
+        width: 120px;
+    }
+    
+    .contener3 .contener3-input input::placeholder{
+        font-size: 14px;
+        font-family: none;
+    }
+  
+
+    .table3 table{
+        min-width:600px;
+    }
+  #search_product{
+        width:400px;
+    }
+
+    
+}
+
+@media (max-width:375px){
+.contener3 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener3 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener3 .navbar6 #nav6 .about-me h2
+{
+    font-size: 10px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener3 .navbar6 #nav6  .about-me img
+{
+     width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.contener3 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener3 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener3 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 8px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener3 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+    .contener3 .header2 h1{
+        font-size:14px;
+    }
+
+  
+    .contener3 .contener3-input{
+        width: 350px;
+    }
+    .contener3 .contener3-input input{
+        width: 100px;
+    }
+    .table3 th,
+    .table3 td{
+        font-size:11px;
+        padding:5px;
+    }
+ #search_product{
+        width:300px;
+    }
+#date_order::placeholder
+{
+    font-size: 15px;
+}
+
+  .contener3 .contener3-input input::placeholder{
+        font-size: 12px;
+        font-family: none;
+    }
+
+}
+/* page 4 */
+/* المبيعات */
+/* title page */
+.contener4 .header2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+}
+.contener4 .header2 h1{
+    font-family: 'Courier New', Courier, monospace;
+    background: linear-gradient(500deg,#3DB14A,#094390);
+    padding: 20px 100px;
+    border-radius: 10px;
+    color: black;
+    box-shadow: 5px 5px 8px black;
+    margin-top: 5px;
+}
+/* *********************************************** */
+/* Navbar */
+.contener4 .navbar  {
+}
+
+
+
+
+/* *********************************************** */
+
+/* *********************************************** */
+/* curd4 - all */
+.contener4 .curd4-all
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.contener4 .curd4-all .curd1
+{
+    background-color: rgba(0, 0, 0, 0.500);
+    box-shadow: 5px 5px 8px black;
+    margin-top: 20px;
+    width: 900px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border: 3px solid white;
+
+}
+/* curd4-all >> curd 1 >> header  */
+.contener4 .curd4-all .curd1 h2
+{
+    background: linear-gradient(500deg,#3DB14A,#094390);
+    width: 300px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* curd4-all >> curd 1 >> input  */
+.contener4 .curd4-all .curd1 .curd-input{}
+.contener4 .curd4-all .curd1 .curd-input input
+{
+    padding: 5px 50px;
+    border-radius: 8px;
+    border: 4px solid black;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-size: 16px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd1 .curd-input input::placeholder
+{
+    color: black;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.contener4 .curd4-all .curd1 .curd-input .payment-all
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+.contener4 .curd4-all .curd1 .curd-input .payment-all #payment
+{
+    padding: 5px 50px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    border: 4px solid black;
+    font-size: 16px;
+}
+.contener4 .curd4-all .curd1 .curd-input .payment-all #payment2
+{
+    padding: 5px 50px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    border: 4px solid black;
+    font-size: 16px;
+}
+
+/* curd4-all >> curd 1 >> Note  */
+.contener4 .curd4-all .curd1 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 20px 250px;
+    border: 3px solid white;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+
+/* curd4-all >> curd 1 >> btn  */
+.contener4 .curd4-all .curd1 .curd-input .curd4-btn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+}
+.contener4 .curd4-all .curd1 .curd-input .curd4-btn button:nth-of-type(1)
+{
+    padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: rgb(123, 3, 3);
+    color: white;
+}
+.contener4 .curd4-all .curd1 .curd-input .curd4-btn button:nth-of-type(2)
+{
+    padding: 8px 45px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: #0A0A1A;
+    color: white;
+}
+#create
+{
+    padding: 8px 45px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: orange;
+    color: black;
+}
+.products-container
+{
+    display: none;
+}
+.products-container.activee
+{
+    display: block;
+}
+
+/* curd4-all >> curd 1 >> total price */
+.totalprice
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    color: white;
+    text-align: center;
+}
+.totalprice #totalprice 
+{
+    border: 4px solid black;
+    background-color: rgb(112, 4, 4);
+    padding: 10px 100px;
+    
+}
+.totalprice #totalprice::placeholder
+{
+    text-align: center;
+    color: white;
+} 
+.total-price
+{
+    background-color: rgb(112, 4, 4);
+    font-size: 22px;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+}
+#totalprice1
+{
+    background-color: rgb(4, 88, 4);
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    font-weight: 700;
+}
+#totalprice1::placeholder
+{
+    color: white;
+}
+
+/* curd4-all >> curd 1 >> Search */
+.search-invouce1
+{
+    margin-top: 20px;
+}
+.search-invouce1 input
+{
+    width: 700px;
+    padding: 10px 0 ;
+    border: 3px solid white;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+.search-invouce1 input::placeholder
+{
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    color: white;
+}
+
+/* curd4-all >> curd 1 >> Table */
+.contener4 .curd4-all .curd-table1
+{
+    margin-top: 30px;
+    width: 100%;
+    
+}
+.contener4 .curd4-all .curd-table1 table
+    {
+        margin: auto;
+        width: 55%;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        background-color: rgba(0, 0, 0, 0.662);
+        border-collapse:collapse;
+        border-radius: 8px;
+        border: 3px solid white;
+    
+    }
+
+
+    
+.contener4 .curd4-all .curd-table1 table thead tr td
+    {
+        border-left: 1px solid white;
+        padding: 10px;
+
+    }
+.contener4 .curd4-all .curd-table1 table tbody tr:hover
+    {
+        background-color: rgba(255, 252, 252, 0.438);
+        color: black;
+    }
+.contener4 .curd4-all .curd-table1 table tbody
+    {
+        font-size: 19px;
+    }
+.contener4 .curd4-all .curd-table1 table tbody tr td
+    {
+        border-bottom: 1px solid white;
+        border-left: 1px solid white;
+        padding: 8px
+    }
+   
+.delete
+{
+    background-color: rgb(200, 5, 5);
+}
+.update
+{
+    background-color: green;
+}
+.print
+{
+    background-color: rgb(185, 121, 3);
+}
+#print
+{
+      background: transparent;
+  border: 2px solid rgb(185, 121, 3);
+  color: white;
+    border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.5s;
+  font-size: 16px;
+  color: white;
+}
+#print:hover
+{
+    background-color: rgb(150, 99, 2);
+}
+.alert4 {
+    display: none;
+    background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 500px;
+    padding: 40px 0px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    z-index: 1000;
+    font-family: 'Courier New', Courier, monospace;
+    border: 3px solid black;
+}
+.alert4 h1 {
+    color: black;
+}
+.alert4 h2 {
+    margin-top: 20px;
+}
+
+.alert4 button {
+    margin-top: 20px;
+    padding: 12px 50px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    background: linear-gradient(90deg,#00ff99,#00ccff);
+    transition: 0.3s;
+}
+
+.alert4 button button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+/* ********************************************* */
+/* curd 2 */
+/* curd4-all >> curd 2 */
+.contener4 .curd4-all .curd2
+{
+    background-color: rgba(0, 0, 0, 0.500);
+    box-shadow: 5px 5px 8px black;
+    margin-top: 20px;
+    width: 900px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border: 3px solid white;
+}
+
+/* curd4-all >> curd 2 >> header */
+.contener4 .curd4-all .curd2 h2
+{
+    background: linear-gradient(90deg,#3DB14A,#094390);
+    width: 300px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* curd4-all >> curd 2 >> curd input */
+.contener4 .curd4-all .curd2 .curd-input{}
+.contener4 .curd4-all .curd2 .curd-input input
+{
+    padding: 8px 0;
+    border-radius: 8px;
+    border: 4px solid black;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-size: 16px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd2 .curd-input input::placeholder
+{
+    color: black;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+.contener4 .curd4-all .curd2 .curd-input .payment-all
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+.contener4 .curd4-all .curd2 .curd-input .payment-all #payment
+{
+    padding: 5px 50px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.contener4 .curd4-all .curd2 .curd-input .payment-all #payment2
+{
+    padding: 5px 50px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+/* curd4-all >> curd 2 >> Note */
+
+.contener4 .curd4-all .curd2 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 20px 250px;
+    border: 3px solid white;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+}
+
+/* curd4-all >> curd 2 >> btn */
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(1)
+{
+    padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: rgb(123, 3, 3);
+    color: white;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(2)
+{
+    padding: 8px 45px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: #0A0A1A;
+    color: white;
+}
+/* curd4-all >> curd 2 >> Table 2 */
+.contener4 .curd4-all .curd-table2
+{
+    margin-top: 20px;
+    width: 100%;
+    
+}
+.contener4 .curd4-all .curd-table2 table
+    {
+        margin: auto;
+        width: 50%;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        background-color: rgba(0, 0, 0, 0.662);
+        border-collapse:collapse;
+        border-radius: 8px;
+        border: 3px solid white;
+    }
+    
+.contener4 .curd4-all .curd-table2 table thead
+    {
+        font-size: 19px;
+        border-bottom: 1px solid white;
+        background-color: black;
+        font-family:sans-serif;
+    }
+.contener4 .curd4-all .curd-table2 table thead tr td
+    {
+        border-left: 1px solid white;
+        padding: 10px;
+    }
+.contener4 .curd4-all .curd-table2 table tbody tr:hover
+    {
+        background-color: rgba(255, 252, 252, 0.438);
+        color: black;
+    }
+.contener4 .curd4-all .curd-table2 table tbody
+    {
+        font-size: 19px;
+    }
+.contener4 .curd4-all .curd-table2 table tbody tr td
+    {
+        border-bottom: 1px solid white;
+        border-left: 1px solid white;
+        padding: 8px
+    }
+@media(max-width:768px){
+
+.contener4 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 50px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener4 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener4 .navbar6 #nav6 .about-me h2
+{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener4 .navbar6 #nav6  .about-me img
+{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.contener4 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener4 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener4 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener4 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+
+
+
+    .contener4 .curd4-all .curd2
+{
+    width: 700px;
+}
+
+/* curd4-all >> curd 2 >> header */
+
+
+/* curd4-all >> curd 2 >> curd input */
+.contener4 .curd4-all .curd2 .curd-input{
+}
+.contener4 .curd4-all .curd2 .curd-input input
+{
+    padding: 8px 0;
+    border-radius: 8px;
+    border: 4px solid black;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-size: 16px;
+    text-align: center;
+    width: 165px;
+}
+.contener4 .curd4-all .curd2 .curd-input input::placeholder
+{
+    color: black;
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+.contener4 .curd4-all .curd2 .curd-input .payment-all
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+.contener4 .curd4-all .curd2 .curd-input .payment-all #payment
+{
+    padding: 5px 50px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.contener4 .curd4-all .curd2 .curd-input .payment-all #payment2
+{
+    padding: 5px 50px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.contener4 .navbar nav{
+    width:240px;
+    height:88.9vh;
+    padding:20px 12px;
+    border-radius: 8px;
+}
+.contener4 .icon-bars button 
+{
+    left: 18px;
+    width: 180px;
+    height: 60px;
+    background: #0F172A;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    color: white;
+    cursor: pointer;
+}
+/* curd4-all >> curd 2 >> Note */
+.contener4 .header2 h1{
+    padding: 20px 0px;
+    width: 220px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 20px 250px;
+    border: 3px solid white;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+}
+
+/* curd4-all >> curd 2 >> btn */
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(1)
+{
+    padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: rgb(123, 3, 3);
+    color: white;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(2)
+{
+    padding: 8px 45px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: #0A0A1A;
+    color: white;
+}
+/* curd4-all >> curd 2 >> Table 2 */
+
+    
+.contener4 .curd4-all .curd-table2 table thead
+    {
+        font-size: 19px;
+        border-bottom: 1px solid white;
+        background-color: black;
+    }
+.contener4 .curd4-all .curd1
+{
+    width: 700px;
+
+}
+
+
+/* curd4-all >> curd 1 >> header  */
+
+
+/* curd4-all >> curd 1 >> input  */
+.contener4 .curd4-all .curd1 .curd-input{}
+.contener4 .curd4-all .curd1 .curd-input input
+{
+    padding: 5px 0px;
+    width:170px ;
+}
+.contener4 .curd4-all .curd1 .curd-input input::placeholder
+{
+    font-size: 15px;
+}
+
+
+
+/* curd4-all >> curd 1 >> Note  */
+.contener4 .curd4-all .curd1 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 10px 0px;
+    border: 3px solid white;
+    width: 500px;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+
+.search-invouce1 input
+{
+    width: 600px;
+    padding: 10px 0 ;
+    border: 3px solid white;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd-table1 table thead
+    {
+        font-size: 18px;
+        border-bottom: 1px solid white;
+        background-color: black;
+    }
+}
+
+@media(max-width:552px){
+
+
+.alert4 {
+    display: none;
+    background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 400px;
+    padding: 40px 0px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    z-index: 1000;
+    font-family: 'Courier New', Courier, monospace;
+    border: 3px solid black;
+}
+.alert4 h1 {
+    color: black;
+}
+.alert4 h2 {
+    margin-top: 20px;
+}
+
+.alert4 button {
+    margin-top: 20px;
+    padding: 12px 50px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    color: black;
+    background: linear-gradient(90deg,#00ff99,#00ccff);
+    transition: 0.3s;
+}
+
+.alert4 button button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+
+.contener4 .curd4-all .curd-table2
+{
+    margin-top: 20px;
+    width: 100%;
+    overflow-x: scroll;
+    
+}
+.contener4 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0px;
+    padding: 10px 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener4 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener4 .navbar6 #nav6 .about-me h2
+{
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener4 .navbar6 #nav6  .about-me img
+{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.contener4 .navbar6 #nav6  .logo{
+    color:#00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener4 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener4 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener4 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+
+    .contener4 .curd4-all .curd2
+{
+    width: 500px;
+}
+
+/* curd4-all >> curd 2 >> header */
+
+
+/* curd4-all >> curd 2 >> curd input */
+.contener4 .curd4-all .curd2 .curd-input{
+}
+.contener4 .curd4-all .curd2 .curd-input input
+{
+    padding: 8px 0;
+    border-radius: 8px;
+    border: 4px solid black;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-size: 16px;
+    text-align: center;
+    width: 110px;
+}
+.contener4 .curd4-all .curd2 .curd-input input::placeholder
+{
+    color: black;
+    font-size: 14px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.contener4 .curd4-all .curd2 .curd-input .payment-all #payment2
+{
+    padding: 5px 50px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.contener4 .navbar nav{
+    width:240px;
+    height:88.9vh;
+    padding:20px 12px;
+    border-radius: 8px;
+}
+.contener4 .icon-bars button 
+{
+    left: 18px;
+    width: 120px;
+    height: 60px;
+    background: #0F172A;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    color: white;
+    cursor: pointer;
+}
+/* curd4-all >> curd 2 >> Note */
+.contener4 .header2 h1{
+    padding: 20px 0px;
+    width: 220px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 20px 250px;
+    border: 3px solid white;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+}
+
+/* curd4-all >> curd 2 >> btn */
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(1)
+{
+    padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: rgb(123, 3, 3);
+    color: white;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(2)
+{
+    padding: 8px 45px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: #0A0A1A;
+    color: white;
+}
+/* curd4-all >> curd 2 >> Table 2 */
+.contener4 .navbar nav ul .about-me a{
+    color:#e3eaf4;
+    position: absolute;
+    bottom: 8%;
+    text-decoration: none;
+    font-size: 20px;
+    
+    
+}
+    
+.contener4 .curd4-all .curd-table2 table thead
+    {
+        font-size: 14px;
+        border-bottom: 1px solid white;
+        background-color: black;
+    }
+.contener4 .curd4-all .curd1
+{
+    width: 500px;
+
+}
+
+
+/* curd4-all >> curd 1 >> header  */
+
+
+/* curd4-all >> curd 1 >> input  */
+.contener4 .curd4-all .curd1 .curd-input{
+}
+.contener4 .curd4-all .curd1 .curd-input input
+{
+    padding: 5px 0px;
+    width:155px ;
+}
+.contener4 .curd4-all .curd1 .curd-input input::placeholder
+{
+    font-size: 14px;
+}
+
+
+
+/* curd4-all >> curd 1 >> Note  */
+.contener4 .curd4-all .curd1 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 10px 0px;
+    border: 3px solid white;
+    width: 400px;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+
+.search-invouce1 input
+{
+    width: 400px;
+    padding: 10px 0 ;
+    border: 3px solid white;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd-table1 
+{
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 100px;
+}
+.contener4 .curd4-all .curd-table1 table thead
+    {
+        font-size: 16px;
+        border-bottom: 1px solid white;
+        background-color: black;
+    }
+}
+
+
+@media(max-width:450px){
+
+.alert4 {
+    display: none;
+    background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 300px;
+    padding: 40px 0px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    z-index: 1000;
+    font-family: 'Courier New', Courier, monospace;
+    border: 3px solid black;
+}
+.alert4 h1 {
+    color: black;
+}
+.alert4 h2 {
+    margin-top: 20px;
+}
+
+.alert4 button {
+    margin-top: 20px;
+    padding: 12px 50px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    background: linear-gradient(90deg,#00ff99,#00ccff);
+    transition: 0.3s;
+}
+
+.alert4 button button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffcc;
+}
+.contener4 .curd4-all .curd-table2
+{
+    margin-top: 20px;
+    width: 100%;
+    overflow-x: scroll;
+    
+}
+    .contener4 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener4 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener4 .navbar6 #nav6 .about-me h2
+{
+    font-size: 12px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener4 .navbar6 #nav6  .about-me img
+{
+     width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.contener4 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener4 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener4 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener4 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+    .contener4 .curd4-all .curd2
+{
+    width: 400px;
+}
+
+/* curd4-all >> curd 2 >> header */
+
+
+/* curd4-all >> curd 2 >> curd input */
+.contener4 .curd4-all .curd2 .curd-input{
+}
+.contener4 .curd4-all .curd2 .curd-input input
+{
+    padding: 8px 0;
+    border-radius: 8px;
+    border: 4px solid black;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-size: 16px;
+    text-align: center;
+    width: 90px;
+    margin-left: 5px;
+}
+.contener4 .curd4-all .curd2 .curd-input input::placeholder
+{
+    color: black;
+    font-size: 12px;
+    font-family:sans-serif;
+}
+
+.contener4 .curd4-all .curd1 .curd-input .curd4-btn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+}
+.contener4 .curd4-all .curd1 .curd-input .curd4-btn button:nth-of-type(1)
+{
+    padding: 8px 20px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: rgb(123, 3, 3);
+    color: white;
+}
+.contener4 .curd4-all .curd1 .curd-input .curd4-btn button:nth-of-type(2)
+{
+    padding: 8px 20px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: #0A0A1A;
+    color: white;
+}
+#create
+{
+    padding: 8px 30px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: orange;
+    color: black;
+}
+.contener4 .curd4-all .curd2 .curd-input .payment-all #payment2
+{
+    padding: 5px 50px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.contener4 .navbar nav{
+    width:240px;
+    height:88.9vh;
+    padding:20px 12px;
+    border-radius: 8px;
+}
+.contener4 .icon-bars button 
+{
+    left: 18px;
+    width: 120px;
+    height: 60px;
+    background: #0F172A;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    color: white;
+    cursor: pointer;
+}
+/* curd4-all >> curd 2 >> Note */
+.contener4 .header2 h1{
+    padding: 20px 0px;
+    width: 220px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 20px 250px;
+    border: 3px solid white;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+}
+
+/* curd4-all >> curd 2 >> btn */
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(1)
+{
+    padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: rgb(123, 3, 3);
+    color: white;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(2)
+{
+    padding: 8px 45px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: #0A0A1A;
+    color: white;
+}
+/* curd4-all >> curd 2 >> Table 2 */
+.contener4 .navbar nav ul .about-me a{
+    color:#e3eaf4;
+    position: absolute;
+    bottom: 8%;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+    
+
+.contener4 .curd4-all .curd-table2 table tbody tr td
+{
+    font-size: 15px;
+}
+.contener4 .curd4-all .curd-table2 table thead
+    {
+        font-size: 14px;
+        border-bottom: 1px solid white;
+        background-color: black;
+    }
+    #delete ,#update
+    {
+        font-size: 15px;
+        padding: 10px;
+    }
+.contener4 .curd4-all .curd1
+{
+    width: 400px;
+
+}
+
+
+/* curd4-all >> curd 1 >> header  */
+
+
+/* curd4-all >> curd 1 >> input  */
+.contener4 .curd4-all .curd1 .curd-input{
+}
+.contener4 .curd4-all .curd1 .curd-input input
+{
+    padding: 5px 0px;
+    width:120px ;
+}
+.contener4 .curd4-all .curd1 .curd-input input::placeholder
+{
+    font-size: 12px;
+}
+
+
+
+/* curd4-all >> curd 1 >> Note  */
+.contener4 .curd4-all .curd1 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 10px 0px;
+    border: 3px solid white;
+    width: 300px;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+
+.search-invouce1 input
+{
+    width: 300px;
+    padding: 10px 0 ;
+    border: 3px solid white;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd-table1 
+{
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 100px;
+}
+.contener4 .curd4-all .curd-table1 table thead
+    {
+        font-size: 16px;
+        border-bottom: 1px solid white;
+        background-color: black;
+    }
+
+    .contener4 .curd4-all .curd1 .curd-input .payment-all #payment
+{
+    padding: 5px 20px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    border: 4px solid black;
+    font-size: 16px;
+}
+.contener4 .curd4-all .curd1 .curd-input .payment-all #payment2
+{
+    padding: 5px 20px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    border: 4px solid black;
+    font-size: 16px;
+}
+}
+
+
+@media(max-width:375px){
+
+
+    .alert4 {
+    display: none;
+    background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 280px;
+    padding: 40px 0px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    z-index: 1000;
+    font-family: 'Courier New', Courier, monospace;
+    border: 3px solid black;
+}
+.alert4 h1 {
+    color: black;
+}
+.alert4 h2 {
+    margin-top: 20px;
+}
+
+.alert4 button {
+    margin-top: 20px;
+    padding: 12px 50px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    background: linear-gradient(90deg,#00ff99,#00ccff);
+    transition: 0.3s;
+}
+
+.alert4 button button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffcc;
+}
+.contener4 .curd4-all .curd-table2
+{
+    margin-top: 20px;
+    width: 100%;
+    overflow-x: scroll;
+    
+}
+    .contener4 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener4 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener4 .navbar6 #nav6 .about-me h2
+{
+    font-size: 10px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener4 .navbar6 #nav6  .about-me img
+{
+     width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.contener4 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener4 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener4 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 8px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener4 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+    .contener4 .curd4-all .curd2
+{
+    width: 300px;
+}
+
+/* curd4-all >> curd 2 >> header */
+.contener4 .header2 h1{
+    border-radius: 10px;
+    color: black;
+    box-shadow: 5px 5px 8px black;
+    margin-top: 5px;
+    width: 50px;
+    font-size: 17px;
+}
+.contener4 .curd4-all .curd2 h2
+{
+    width: 200px;
+}
+.contener4 .curd4-all .curd1 h2
+{
+    background: linear-gradient(500deg,#3DB14A,#094390);
+    width: 150px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+.contener4 .curd4-all .curd-table2
+{
+    width: 100%;
+    overflow-x: auto;
+    
+}
+/* curd4-all >> curd 2 >> curd input */
+.contener4 .curd4-all .curd2 .curd-input{
+}
+.contener4 .curd4-all .curd2 .curd-input input
+{
+    padding: 8px 0;
+    border-radius: 8px;
+    border: 4px solid black;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-size: 16px;
+    text-align: center;
+    width: 90px;
+    margin-left: 5px;
+}
+.contener4 .curd4-all .curd2 .curd-input input::placeholder
+{
+    color: black;
+    font-size: 12px;
+    font-family:sans-serif;
+}
+
+.contener4 .curd4-all .curd1 .curd-input .curd4-btn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+}
+.contener4 .curd4-all .curd1 .curd-input .curd4-btn button:nth-of-type(1)
+{
+    padding: 8px 20px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: rgb(123, 3, 3);
+    color: white;
+}
+.contener4 .curd4-all .curd1 .curd-input .curd4-btn button:nth-of-type(2)
+{
+    padding: 8px 20px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: #0A0A1A;
+    color: white;
+}
+#create
+{
+    padding: 8px 0px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: orange;
+    color: black;
+    width: 50px;
+}
+#add2-invoice
+{
+    padding: 8px 5px;
+
+}
+
+#cansel2-invoice
+{
+    padding: 8px 5px;
+}
+
+.contener4 .curd4-all .curd2 .curd-input .payment-all #payment2
+{
+    padding: 5px 50px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.contener4 .navbar nav{
+    width:240px;
+    height:88.9vh;
+    padding:20px 12px;
+    border-radius: 8px;
+}
+.contener4 .icon-bars button 
+{
+    left: 18px;
+    width: 120px;
+    height: 60px;
+    background: #0F172A;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    color: white;
+    cursor: pointer;
+}
+/* curd4-all >> curd 2 >> Note */
+.contener4 .header2 h1{
+    padding: 20px 0px;
+    width: 220px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 20px 250px;
+    border: 3px solid white;
+}
+.contener4 .curd4-all .curd2 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+}
+
+/* curd4-all >> curd 2 >> btn */
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(1)
+{
+    padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: rgb(123, 3, 3);
+    color: white;
+}
+.contener4 .curd4-all .curd2 .curd-input .curd4-btn button:nth-of-type(2)
+{
+    padding: 8px 45px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    background-color: #0A0A1A;
+    color: white;
+}
+/* curd4-all >> curd 2 >> Table 2 */
+.contener4 .navbar nav ul .about-me a{
+    color:#e3eaf4;
+    position: absolute;
+    bottom: 8%;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+    
+
+.contener4 .curd4-all .curd-table2 table tbody tr td
+{
+    font-size: 15px;
+}
+.contener4 .curd4-all .curd-table2 table thead
+    {
+        font-size: 14px;
+        border-bottom: 1px solid white;
+        background-color: black;
+    }
+    #delete ,#update
+    {
+        font-size: 15px;
+        padding: 10px;
+    }
+.contener4 .curd4-all .curd1
+{
+    width: 300px;
+
+}
+
+
+/* curd4-all >> curd 1 >> header  */
+
+
+/* curd4-all >> curd 1 >> input  */
+.contener4 .curd4-all .curd1 .curd-input{
+}
+.contener4 .curd4-all .curd1 .curd-input input
+{
+    padding: 5px 0px;
+    width:80px ;
+    margin-left: 10px;
+}
+.contener4 .curd4-all .curd1 .curd-input input::placeholder
+{
+    font-size: 10px;
+}
+
+
+
+/* curd4-all >> curd 1 >> Note  */
+.contener4 .curd4-all .curd1 .curd-input .note-invoice
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input
+{
+    color: white;
+    background-color: black;
+    padding: 10px 0px;
+    border: 3px solid white;
+    width: 150px;
+}
+.contener4 .curd4-all .curd1 .curd-input .note-invoice input::placeholder
+{
+    color: white;
+    font-size: 17px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+
+.search-invouce1 input
+{
+    width: 200px;
+    padding: 10px 0 ;
+    border: 3px solid white;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+.contener4 .curd4-all .curd-table1 
+{
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 100px;
+}
+.contener4 .curd4-all .curd-table1 table thead
+    {
+        font-size: 16px;
+        border-bottom: 1px solid white;
+        background-color: black;
+    }
+
+    .contener4 .curd4-all .curd1 .curd-input .payment-all #payment
+{
+    padding: 5px 10px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    border: 4px solid black;
+    font-size: 16px;
+}
+.contener4 .curd4-all .curd1 .curd-input .payment-all #payment2
+{
+    padding: 5px 20px;
+    background-color: rgba(255, 255, 255, 0.708);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    border: 4px solid black;
+    font-size: 16px;
+}
+}
+
+
+/* ************************************* */
+/* page 5 */
+/*  الموظفين */
+/* header */
+.contener5 .header2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.contener5 .header2 h1{
+    font-family: 'Courier New', Courier, monospace;
+    background: linear-gradient(500deg,#3DB14A,#094390);
+    padding: 20px 100px;
+    border-radius: 10px;
+    color: black;
+    box-shadow: 5px 5px 8px black;
+    margin-top: 5px;
+}
+/* Navbar */
+
+
+
+/* curd */
+.contener5 .curd-all
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+.contener5 .curd-all .curd1 
+{
+    background-color: rgba(0, 0, 0, 0.500);
+    width: 300px;
+    border: 3px solid #00cc66;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 15px;
+
+}
+.contener5 .curd-all .curd1 i
+{
+    font-size: 25px;
+}
+.contener5 .curd-all .curd1 span:nth-of-type(1)
+{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    
+} 
+.contener5 .curd-all .curd1 span:nth-of-type(2)
+{
+    background-color: black;
+    border: 2px solid white;
+    width: 200px;
+    padding: 10px 0;
+    font-size: 22px;
+    text-align: center;
+    border-radius: 10px;
+}
+/* input */
+.contener5 .curd-input
+{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 25px;
+
+}
+.contener5 .curd-input .input
+{
+    background-color: rgba(0, 0, 0, 0.500);
+    box-shadow: 5px 5px 8px black;
+    padding: 30px;
+    border-radius: 15px;
+    border: 3px solid white;
+
+}
+.contener5 .curd-input .input input
+{
+    text-align: center;
+    padding: 8px 25px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.571);
+    color: black;
+    border: none;
+    border: 3.5px solid black;
+    outline: none;
+    margin-bottom: 20px;
+}
+.contener5 .curd-input .input input::placeholder
+{
+    color: black;
+    font-weight: 600;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+}
+.contener5 .curd-input .input .curd-btn 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+.contener5 .curd-input .input .curd-btn button
+{
+    width: 600px;
+    padding: 7px 0;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    background-color: #0A0A1A;
+    color: white;
+    border-radius: 15px;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+    border: 2px solid white;
+} 
+
+#date-emp
+{
+    padding: 8px 50px
+}
+
+.contener5 .curd-search 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+}
+.contener5 .curd-search 
+{
+    padding: 15px 100px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.contener5 .curd-search input
+{
+    width: 800px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #0A0A1A;
+    border: 2px solid white;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+}
+
+    .contener5 .curd-search  input::placeholder
+    {
+        color: white;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: 400;
+        font-size: 18px;
+    }
+.last
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+}
+.last2
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+}
+
+.totalsalary
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.totalsalary #totalsalaryall
+{
+    padding: 8px 100px;
+    background-color: rgb(2, 91, 2);
+    color: white;
+    border:3px solid white;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+    /* table */
+
+.contener5 .table
+{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 25px;
+        margin-bottom: 30px;
+}
+.ahd
+{
+    width: 90%;
+    overflow-x: auto; 
+}
+    /* عرض الشريط */
+.ahd::-webkit-scrollbar {
+    height: 10px;   
+}
+
+/* الخلفية */
+.ahd::-webkit-scrollbar-track {
+    background: linear-gradient(90deg,#0f3c5f,#2e8b57);
+}
+
+/* الجزء المتحرك */
+.ahd::-webkit-scrollbar-thumb {
+    border-radius: 50px;
+    background-color: black;
+}
+
+/* لما تحط الماوس عليه */
+.ahd::-webkit-scrollbar-thumb:hover {}
+.contener5 .table table
+    {
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        background-color: rgba(0, 0, 0, 0.662);
+        border-collapse:collapse;
+        border-radius: 8px;
+        border: 3px solid white;
+    }
+    
+.contener5 .table table thead
+    {
+        font-size: 19px;
+        border-bottom: 1px solid white;
+        background-color: black;
+    }
+.contener5 .table table thead tr td
+    {
+        border-left: 1px solid white;
+        padding: 10px;
+    }
+.contener5 .table table tbody tr:hover
+    {
+        background-color: rgba(255, 252, 252, 0.438);
+        color: black;
+    }
+    
+    
+.contener5 .table table tbody
+    {
+        font-size: 19px;
+    }
+.contener5 .table table tbody tr td
+    {
+        border-bottom: 1px solid white;
+        border-left: 1px solid white;
+        padding: 8px
+    }
+
+    .alert5
+    {
+      background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 500px;
+    height: 250px;
+    padding: 10px 10px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    z-index: 1000;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center ;
+    gap: 30px;
+    display: none;
+}
+
+    .alert5 button
+    {
+        padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(123, 3, 3);
+    color: white;
+    transition: 0.2s;
+    font-size: 17px;
+}
+.alert5 button:hover
+{
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+    font-size: 16px;
+}
+    .alert5 h2
+    {
+        font-family: 'Courier New', Courier, monospace;
+        padding:0 15px;
+        background-color: black;
+        border-radius: 8px;
+        width: 200px;
+
+    }
+    .alert5 span
+    {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 25px;
+        background-color: black;
+        padding: 5px;
+        border: 2px solid white;
+        border-radius: 5px;
+    }
+   
+/* media page 5 */
+/*  media 768 px */
+@media (max-width:768px) {
+    /* header */
+
+
+    .contener5 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0px;
+    padding: 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener5 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener5 .navbar6 #nav6 .about-me h2
+{
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener5 .navbar6 #nav6  .about-me img
+{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.contener5 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener5 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener5 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 7px;
+    border-radius: 8px;
+    
+}
+
+.contener5 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+    /* header */
+    .contener5 .header2 h1{
+    padding: 20px 30px;
+}
+    .contener5 .header2 h1{
+    padding: 20px 70px;
+}
+/* nav */
+
+/* input */
+.contener5 .curd-input .input
+{
+    background-color: rgba(0, 0, 0, 0.500);
+    box-shadow: 5px 5px 8px black;
+    padding: 30px 100px;
+    border-radius: 15px;
+    width: 650px;
+}
+
+#extrahour-emp ,#price-extrahour-emp ,#country-emp
+{
+    width: 200px;
+}
+
+}
+
+/* media 552 px */
+@media (max-width:552px) {
+.contener5 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0px;
+    padding: 10px 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener5 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener5 .navbar6 #nav6 .about-me h2
+{
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener5 .navbar6 #nav6  .about-me img
+{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.contener5 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener5 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener5 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener5 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+    /* header */
+    .contener5 .header2 h1{
+    padding: 20px 30px;
+}
+/* nav */
+
+/* input */
+
+.contener5 .curd-input .input
+{
+    background-color: rgba(0, 0, 0, 0.500);
+    box-shadow: 5px 5px 8px black;
+    padding: 30px 90px;
+    border-radius: 15px;
+    width: 400px;
+}
+.last
+{
+    flex-direction: column;
+}
+.contener5 .curd-search .search input
+{
+    width: 200px;
+}
+.contener5 .curd-all .curd1 
+{
+    width: 240px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 8px black;
+}
+.last2 #dis-count
+{
+    width: 150px;
+}
+.last2 #sib-count
+{
+    width: 150px;
+}
+.last #price-extrahour-emp
+{
+    width: 220px;
+}
+.last #country-emp
+{
+    width: 220px;
+}
+.last #extrahour-emp
+{
+    width: 220px;
+}
+
+
+    .alert5
+    {
+      background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 400px;
+    height: 250px;
+    padding: 10px 10px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    z-index: 1000;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center ;
+    gap: 30px;
+    display: none;
+}
+
+    .alert5 button
+    {
+        padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(123, 3, 3);
+    color: white;
+    transition: 0.2s;
+    font-size: 17px;
+}
+.alert5 button:hover
+{
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+    font-size: 16px;
+}
+    .alert5 h2
+    {
+        font-family: 'Courier New', Courier, monospace;
+        padding: 0 15px;
+        background-color: black;
+        border-radius: 8px;
+        width: 200px;
+
+    }
+    .alert5 span
+    {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 20px;
+    }
+   
+
+
+
+}
+/* media 450 px */
+@media (max-width:450px) {
+
+     .contener5 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener5 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener5 .navbar6 #nav6 .about-me h2
+{
+    font-size: 12px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener5 .navbar6 #nav6  .about-me img
+{
+     width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.contener5 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener5 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener5 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 2px;
+    border-radius: 8px;
+    
+}
+
+.contener5 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+    /* header */
+    .contener5 .header2 h1{
+    padding: 15px 10px;
+}
+/* nav */
+
+/* input */
+.contener5 .curd-input .input
+{
+    background-color: rgba(0, 0, 0, 0.500);
+    box-shadow: 5px 5px 8px black;
+    padding: 30px 90px;
+    border-radius: 15px;
+    width: 400px;
+}
+.last
+{
+    flex-direction: column;
+}
+.contener5 .curd-search .search input
+{
+    width: 200px;
+}
+
+.contener5 .curd-all .curd1 
+{
+    width: 200px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 8px black;
+}
+
+.contener5 .curd-all .curd1 span:nth-of-type(2)
+{
+    width: 150px;
+}
+
+.contener5 .navbar nav ul .about-me a{
+    bottom: 10%;
+
+    
+}
+
+
+
+
+    .alert5
+    {
+      background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 350px;
+    height: 250px;
+    padding: 10px 10px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    z-index: 1000;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center ;
+    gap: 30px;
+    display: none;
+}
+
+    .alert5 button
+    {
+        padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(123, 3, 3);
+    color: white;
+    transition: 0.2s;
+    font-size: 17px;
+}
+.alert5 button:hover
+{
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+    font-size: 16px;
+}
+    .alert5 h2
+    {
+        font-family: 'Courier New', Courier, monospace;
+        padding: 0 10px;
+        background-color: black;
+        border-radius: 8px;
+        width: 200px;
+
+    }
+    .alert5 span
+    {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 18px;
+        background-color: black;
+        border-radius: 5px ;
+        padding: 5px;
+        border: 2px solid white;
+    }
+   
+}
+/* media 375 px  */
+@media (max-width:375px) {
+
+
+    .alert5
+    {
+      background-color: rgb(106, 3, 3); 
+    color: #fff; 
+    width: 300px;
+    height: 250px;
+    padding: 10px 10px;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    z-index: 1000;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center ;
+    gap: 30px;
+    display: none;
+}
+       .alert5 button
+    {
+        padding: 8px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(123, 3, 3);
+    color: white;
+    transition: 0.2s;
+    font-size: 17px;
+}
+.alert5 button:hover
+{
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+    font-size: 16px;
+}
+    .alert5 h2
+    {
+        font-family: 'Courier New', Courier, monospace;
+        padding: 0 10px;
+        background-color: black;
+        border-radius: 8px;
+        width: 200px;
+
+    }
+    .alert5 span
+    {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 18px;
+        background-color: black ;
+        padding: 5px;
+        border-radius: 5px;
+        border: 2px solid white;
+    }
+.contener5 .navbar6 #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 10px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contener5 .navbar6 #nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.contener5 .navbar6 #nav6 .about-me h2
+{
+    font-size: 10px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.contener5 .navbar6 #nav6  .about-me img
+{
+     width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.contener5 .navbar6 #nav6  .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contener5 .navbar6  #nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.contener5 .navbar6 #nav6  ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 8px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+.contener5 .navbar6 #nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+
+#totalsalaryall
+{width: 280px;
+}
+   .last2 #dis-count
+    {
+        width: 120px;
+    }
+
+    /* header */
+    .contener5 .header2 h1{
+    padding: 15px 10px;
+    margin-left: 30px;
+}
+
+/* nav */
+
+
+/* input */
+.contener5 .curd-input .input
+{
+    background-color: rgba(0, 0, 0, 0.500);
+    box-shadow: 5px 5px 8px black;
+    padding: 30px 40px;
+    border-radius: 15px;
+    width: 300px;
+}
+.last
+{
+    flex-direction: column;
+}
+.contener5 .curd-search .search input
+{
+    width: 200px;
+}
+.contener5 .curd-search .search
+{
+    box-shadow: 5px 5px 8px black;
+    background-color: rgba(0, 0, 0, 0.500);
+    padding: 15px 50px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contener5 .curd-all .curd1 
+{
+    width: 160px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 8px black;
+}
+
+.contener5 .curd-all .curd1 span:nth-of-type(2)
+{
+    width: 120px;
+}
+.contener5 .curd-all .curd1 span:nth-of-type(1)
+{
+    font-size: 17px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    
+} 
+.contener5 .navbar nav ul .about-me a{
+    bottom: 10%;
+}
+}
+
+/* page 6 */
+/* start */
+/* body */
+/* ===============================
+   About / Profile Page
+================================ */
+
+/* @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap'); */
+
+.body7{
+    font-family:'Courier New', Courier, monospace;
+    margin: 0;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    min-height: 100vh;
+    direction: rtl;
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+/* navbar */
+.navbar6{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+#nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#nav6 .about-me h2
+{
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#nav6 .about-me img
+{
+     width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+#nav6 .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+#nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+#nav6 ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 19px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: 0.3s;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 2px solid white;
+}
+
+#nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+/* container */
+.contener6{
+    width: 85%;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+/* card */
+.aboutme-all{
+    background: rgba(255,255,255,0.05);
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+    backdrop-filter: blur(10px);
+}
+
+/* ===============================
+   image
+================================ */
+
+.aboutme-img{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.aboutme-img img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00e5ff;
+    box-shadow: 0 0 25px rgba(0,229,255,0.5);
+}
+
+/* ===============================
+   text
+================================ */
+
+.aboutme-contact{
+    margin-bottom: 40px;
+}
+
+.aboutme-contact h1{
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 25px;
+    font-weight: 900;
+}
+
+/* ===============================
+   Paragraphs / Text Styling
+================================ */
+
+.aboutme-contact p {
+    font-family: 'Cairo', 'Tajawal', sans-serif; /* خطوط عربية جذابة */
+    font-size: 16px;
+    color: #e0e0e0; /* لون فاتح على الخلفية الداكنة */
+    line-height: 2; /* مسافة مريحة بين السطور */
+    margin-bottom: 25px; /* مسافة بين الفقرات */
+    text-align: justify; /* تنظيم النص */
+    word-spacing: 1px;
+    letter-spacing: 0.5px;
+}
+
+/* قوائم داخل الفقرة */
+.aboutme-contact ul {
+    list-style: disc;
+    margin-left: 20px;
+    margin-top: 10px;
+    color: #fff;
+    line-height: 1.8;
+}
+
+.aboutme-contact li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* عناوين داخل الفقرة (bold) */
+.aboutme-contact strong {
+    color: #00e5ff; /* يبرز العناوين */
+    font-weight: 700;
+}
+
+   /* skills */
+
+.skills{
+    margin: 40px 0;
+    text-align: center;
+}
+
+.skills h3{
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.skill-list{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 20px;
+}
+
+.skill{
+    background: #00e5ff;
+    color: black;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: 3px solid black;
+}
+
+.skill:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+   /* features */
+
+   .features{
+       margin-top: 30px;
+    }
+    
+    .features-title{
+        text-align: center;
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+    
+    .features-sub{
+        text-align: center;
+        color: #bbb;
+    margin-bottom: 25px;
+    font-size: 25px;
+    background-color: black;
+    border-radius: 10px;
+    padding: 5px;
+    border: 3px solid white;
+}
+
+.features-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+}
+
+.feature-card{
+    background: rgba(255,255,255,0.06);
+    padding: 25px;
+    border-radius: 18px;
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.feature-card:hover{
+    transform: translateY(-10px);
+    border-color: #00e5ff;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.feature-card i{
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #00e5ff;
+}
+
+.feature-card h3{
+    margin-bottom: 12px;
+    font-size: 25px;
+    color: black;
+}
+
+.feature-card ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.feature-card li{
+    color: #ddd;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+/* ===============================
+contact buttons
+================================ */
+
+.contact{
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.contact a:hover{
+
+font-size: 23px;
+transition: 0.3s;
+
+}
+.contact a{
+    text-decoration: none;
+    background: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-size: 20px;
+}
+.contact a:nth-of-type(1)
+{
+    background-color: #4285F4;
+    color: black;
+    border: 2px solid white;
+}
+.contact a:nth-of-type(2)
+{
+    border: 3px solid black;
+    background-color: #25d366;
+    color: black;
+}
+.contact a:nth-of-type(3)
+{
+    border: 2px solid white;
+    color: white;
+    background-color: black;
+}
+/* end */
+
+/* media page 6 */
+/* ==========================
+   Responsive Media Queries
+=========================== */
+
+/* ===== 1024px ===== */
+@media (max-width: 1024px){
+    .contener6{
+        width: 90%;
+        padding: 50px 15px;
+    }
+    .aboutme-contact h1{
+        font-size: 38px;
+    }
+    .skills h3, .features-title{
+        font-size: 26px;
+    }
+}
+
+/* ===== 992px ===== */
+@media (max-width: 992px){
+    .aboutme-contact h1{
+        font-size: 36px;
+    }
+    .aboutme-contact p{
+        font-size: 15px;
+        line-height: 1.9;
+    }
+    .skills h3, .features-title{
+        font-size: 24px;
+    }
+    .skill{
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+/* ===== 768px ===== */
+@media (max-width: 768px){
+
+#nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    padding: 10px 50px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+#nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#nav6 .about-me h2
+{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#nav6 .about-me img
+{
+     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+#nav6 .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+#nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+#nav6 ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: 0.3s;
+    padding: 8px 12px;
+    border-radius: 8px;
+    
+}
+
+#nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+    /* ********************** */
+    .aboutme-contact h1{
+        font-size: 32px;
+        text-align: center;
+    }
+    .aboutme-contact p{
+        font-size: 14px;
+        line-height: 1.8;
+    }
+    .features-grid{
+        grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    }
+    .feature-card{
+        padding: 20px;
+    }
+    .skill-list{
+        justify-content: center;
+    }
+}
+
+/* ===== 552px ===== */
+@media (max-width: 552px){
+
+
+
+
+#nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 50px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+#nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#nav6 .about-me h2
+{
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#nav6 .about-me img
+{
+     width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+#nav6 .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+#nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    
+}
+
+#nav6 ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+#nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+    .aboutme-img img{
+        width: 120px;
+        height: 120px;
+    }
+    .aboutme-contact h1{
+        font-size: 28px;
+    }
+    .features-grid{
+        grid-template-columns: 1fr;
+    }
+    .skill{
+        padding: 7px 14px;
+        font-size: 13px;
+    }
+    .contact a{
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+}
+
+/* ===== 450px ===== */
+@media (max-width: 450px){
+
+
+
+    #nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 50px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+#nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#nav6 .about-me h2
+{
+    font-size: 12px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#nav6 .about-me img
+{
+     width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+#nav6 .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+#nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 2px;
+    
+}
+
+#nav6 ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+#nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+    .aboutme-contact h1{
+        font-size: 26px;
+    }
+    .aboutme-contact p{
+        font-size: 13px;
+    }
+    .feature-card{
+        padding: 18px;
+    }
+    .skills h3, .features-title{
+        font-size: 22px;
+    }
+}
+
+/* ===== 375px ===== */
+@media (max-width: 375px){
+
+#nav6{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 50px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+#nav6 .about-me
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#nav6 .about-me h2
+{
+    font-size: 11px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#nav6 .about-me img
+{
+     width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+#nav6 .logo{
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+#nav6 ul{
+    list-style: none;
+    display: flex;
+    gap: 2px;
+    
+}
+
+#nav6 ul li a{
+    text-decoration: none;
+    color: white;
+    font-size:8px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: 0.3s;
+    padding: 8px 0px;
+    border-radius: 8px;
+    
+}
+
+#nav6 ul li a:hover{
+    background: #00e5ff;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+    .aboutme-img img{
+        width: 100px;
+        height: 100px;
+    }
+    .aboutme-contact h1{
+        font-size: 24px;
+    }
+    .aboutme-contact p{
+        font-size: 12px;
+        line-height: 1.7;
+    }
+    .skills h3, .features-title{
+        font-size: 20px;
+    }
+    .feature-card h3{
+        font-size: 16px;
+    }
+    .feature-card li{
+        font-size: 12px;
+    }
+    .skill{
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+    .contact a{
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <link rel="icon" href="img2.png">
+    <link rel="stylesheet" href="index.css">
+    <title>فاتورتي</title>
+</head>
+<body class="body6">
+    <div class="contener4">
+
+    <div class="header2">
+            <h1>المبيعات</h1>
+    </div>
+
+  <div class="navbar6">
+            <nav id="nav6">
+             
+        <ul>
+            <li><a href="index6.html">About Me<i class="fa-solid fa-user"></i></a></li>
+            <li><a href="index3.html">العملاء<i class="fa-solid fa-users"></i></a></li>
+            <li><a href="index2.html">المخازن<i class="fa-solid fa-cart-shopping"></i></a></li>
+            <li><a href="index5.html">الموظفين<i class="fa-solid fa-users"></i></a></li>
+        </ul>
+        <div class="about-me">
+            <h2>فاتورتي</h2>
+               <img src="img2.png" alt=""> 
+             </div>
+    </nav>
+        </div>
+
+    <!-- <div class="icon-bars">
+        <button id="icon">
+            <i class="fa-solid fa-bars"></i>
+        </button>  
+    </div> -->
+
+    <div class="alert4" id="alert4">
+        <h1> !!تنبية </h1>
+        <h2>هل انت متاكد من حذف الفاتورة ؟</h2>
+        <button id="yes">نعم</button>
+        <button id="no">لا</button>
+    </div>
+
+    <div class="curd4-all">
+<!-- curd2 -->
+    <div class="curd2">
+                <h2> اضافة منتج</h2>
+            
+                <div class="curd-input">
+                    <div class="products-container">
+                        <!-- <input type="number" name="" id="discount-invoice" placeholder="الخصم" oninput="sumcurd2()">
+                        <input type="number" name="" id="count-invoice" placeholder="الكمية" oninput="sumcurd2()">
+                        <input type="number" name="" id="price-invoice" placeholder=" السعر" oninput="sumcurd2()">
+                        <input type="text" name="" id="namee-invoice" placeholder="اسم / باركود"> -->
+                    </div>
+                    
+                <!-- <div class="totalprice">
+                    <input type="number" readonly placeholder="الحساب النهائي" id="totalprice">
+                </div> -->
+                 
+
+            <div class="curd4-btn">
+                <button  id="cansel2-invoice">الغاء</button>
+                <button id="add2-invoice">حفظ</button>
+                <button id="create">انشاء</button>
+            </div>
+
+            </div>
+        </div>
+
+    <div class="curd-table2">
+        <table>
+            <thead>
+
+                <tr>
+                <td class="delete"><i class="fa-solid fa-trash"></i></td>
+                <td class="update"><i class="fa-solid fa-pen"></i></td>
+                <td id="tr_totalprice_curd2">الاجمالي</td>
+                <td>الخصم</td>
+                <td>الكمية</td>
+                <td>السعر </td>
+                <td>اسم/باركود</td>
+                <td>#</td>
+            </tr>
+        </thead>
+            <tbody id="tb4">
+                <!-- <tr>
+                    <td><button id="update"><i class="fa-solid fa-pen"></i></button></td>
+                    <td><button id="delete"><i class="fa-solid fa-trash"></button></td>
+                    <td>done</td>
+                    <td>30</td>
+                    <td>25/2/2026</td>
+                    <td>ahd</td>
+                    <td>255</td>
+                    <td>1</td>
+                </tr> -->
+            </tbody>
+        </table>
+    </div>
+<!-- curd 1 -->
+    <div class="curd1">
+                <h2>بيانات الفاتورة </h2>
+            
+                <div class="curd-input">
+                <input type="date" name="" id="date-invoice" placeholder="التاريخ">
+                <input type="text" name="" id="name-invoice" placeholder="اسم العميل">
+                <input type="number" name="" id="id-invoice" placeholder="رقم الفاتورة">
+
+                <div class="payment-all">
+                    <label for="payment"></label>
+                    <select name="" id="payment">
+                    <option value="cash">كاش</option>
+                    <option value="visa">فيزا</option>
+                    <option value="bank">بنك</option>
+                </select>
+                <label for="payment2"></label>
+                <select name="" id="payment2">
+                    <option value="paid">مدفوع</option>
+                    <option value="unpaid">غير مدفوع</option>
+                </select>
+                 
+            </div>
+
+            <div class="totalprice">
+                    <input type="number" readonly placeholder="الحساب " id="totalprice1">
+                </div>
+
+            <div class="note-invoice">
+                <input type="text" id="note-invoice" placeholder="الملاحظات">
+            </div>
+
+            <div class="curd4-btn">
+                <button id="cansel-invoice">الغاء</button>
+                <button id="add-invoice">حفظ</button>
+            </div>
+
+            </div>
+    </div>
+
+    <div class="search-invouce1">
+            <input onkeyup="searchdata()" type="search" id="search-invouce" placeholder="ابحث هنا">
+    </div>
+
+    <div class="curd-table1">
+        <table>
+            <thead>
+
+                <tr>
+                    <td class="print"><i class="fa-solid fa-print"></i></td>
+                    <td class="update"><i class="fa-solid fa-pen"></i></td>
+                    <td class="delete"><i class="fa-solid fa-trash"></i></td>
+                <td>الحسابي</td>
+                <td>الملاحظات</td>
+                <td>حالة الدفع</td>
+                <td>طريقة الدفع</td>
+                <td>التاريخ</td>
+                <td>اسم العميل</td>
+                <td>رقم الفاتورة</td>
+                <td>#</td>
+            </tr>
+        </thead>
+            <tbody id="tbody4">
+                <!-- <tr>
+                    <td><button id="print"><i class="fa-solid fa-print" style="color: rgb(252, 252, 252);"></i></button></td>
+                    <td><button id="update"><i class="fa-solid fa-pen"></i></button></td>
+                    <td><button id="delete"><i class="fa-solid fa-trash"></button></td>
+                    <td>djsajd</td>
+                    <td>done</td>
+                    <td>cash</td>
+                    <td>25/2/2026</td>
+                    <td>ahd</td>
+                    <td>255</td>
+                    <td>1</td>
+                </tr> -->
+            </tbody>
+        </table>
+    </div>
+
+    </div>
+    </div>
+    <script src="index4.js"></script>
+</body>
+</html>

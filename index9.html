@@ -1,0 +1,229 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+        <link rel="icon" href="img2.png">
+        <link rel="stylesheet" href="indexdemo.css">
+        <title>فاتورتي</title></head>
+    </head>
+    <body class="body">
+        <div class="contener5">
+
+        <div class="header2">
+                <h1>الموظفين</h1>
+        
+        </div>
+
+        <div class="navbar6">
+            <nav id="nav6">
+        <ul>
+            <li><a href="index6.html">About Me<i class="fa-solid fa-user"></i></a></li>
+            <li><a href="index8.html">العملاء<i class="fa-solid fa-users"></i></a></li>
+            <li><a href="index10.html">المبيعات<i class="fa-solid fa-bag-shopping"></i></a></li>
+            <li><a href="index7.html">المخازن<i class="fa-solid fa-cart-shopping "></i></a></li>
+        </ul>
+         <div class="about-me">
+               <h2><a href="index.html">فاتورتي</a></h2>
+             <img src="img2.png" alt=""> 
+             </div>
+    </nav>
+        </div>
+
+
+        <div class="curd-all">
+
+            <div class="curd1">
+                <i class="fa-solid fa-dollar-sign" style="color:  rgb(40, 173, 104);"></i>
+                <span>اجمالي الرواتب</span>
+                <span id="span1">6300</span>
+            </div>
+            
+            <div class="curd1">
+                <i class="fa-solid fa-users" style="color:  rgb(40, 173, 104);"></i>
+                <span>عدد الموظفين</span>
+                <span id="span2">1</span>
+            </div>
+
+        </div>
+
+        <div class="curd-input">
+            <div class="input">
+
+                <input type="text" name="Jop-Title-Emp" id="jop-emp" placeholder="المسمى الوظيفي">
+                <input type="number" name="Number-Phone-Emp" id="number-emp" placeholder="رقم الجوال">
+                <input type="number" name="Id-Emp" id="id-emp" placeholder="الرقم القومي">
+                <input type="text" name="Name-Emp" id="name-emp" placeholder="اسم الموظف">
+                <br>
+                <input type="date" name="Date-Emp" id="date-emp" placeholder="تاريخ التوظيف">
+                <input type="email" name="Vaction-Emp" id="vaction-emp" placeholder="ايام الاجازة">
+                <input type="number" name="Word-hour-Emp" id="workhour-emp" placeholder="ساعات العمل">
+                <input type="number" name="Salary-Emp" id="salary-emp" placeholder="الراتب" oninput="alltotalsalary()">
+                <br>
+                <div class="last">
+                <input type="number" name="Extra-hour-Emp" id="extrahour-emp" placeholder="ساعات اضافية" oninput="alltotalsalary()">
+                <input type="number" name="Price-Extra-hour-Emp" id="price-extrahour-emp" placeholder="سعر الساعة " oninput="alltotalsalary()">
+                <input type="text" name="Country-Emp" id="country-emp" placeholder="الاقامه(المدينة)">
+                </div>
+                <div class="last2">
+                    <input type="number" name="Dis-Count" id="dis-count" placeholder="الخصم" oninput="alltotalsalary()">
+                    <input type="number" name="Sib-Count" id="sib-count" placeholder="المكافات" oninput="alltotalsalary()">
+                </div>
+                <div class="totalsalary">
+                    <input type="number" placeholder="اجمالي الراتب" id="totalsalaryall" name="total_salary" readonly>
+                </div>
+                
+                <div class="curd-btn">
+                <button id="add-emp_demo">اضافة موظف</button>
+                </div>
+
+            </div>
+            
+        </div>
+
+        <div class="curd-search">
+                <input type="search" name="" id="search-emp" placeholder="ابحث هنا">
+        </div>
+
+        <div class="table">
+            <div class="ahd">
+
+                <table>
+                    <thead>
+                        <tr>
+                        <td><i class="fa-solid fa-pen"></i></td>
+                        <td><i class="fa-solid fa-trash"></i></td>
+                        <td>اجمالي الراتب</td>
+                        <td>المكافات</td>
+                        <td>الخصم</td>
+                        <td>ساعات اضافية </td>
+                        <td>سعر الساعة</td>
+                        <td>الاقامة</td>
+                        <td>تاريخ التوظيف</td>
+                        <td>ايام الاجازة </td>
+                        <td>ساعات العمل</td>
+                        <td>الراتب</td>
+                        <td>المسمى الوظيفي</td>
+                        <td>الرقم الجوال</td>
+                        <td>الرقم القومي</td>
+                        <td>الاسم</td>
+                        <td>#</td>
+                    </tr>
+                </thead>
+                <tbody id="tbody5">
+                    <tr>
+                        <td><button id="update"><i class="fa-solid fa-pen"></i></button></td>
+                        <td><button id="delete"><i class="fa-solid fa-trash"></i></button></td>
+                        <td>6300</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>cairo</td>
+                        <td>25/3/2026</td>
+                        <td>20</td>
+                        <td>8</td>
+                        <td>6300</td>
+                        <td>Emp</td>
+                        <td>0987654321</td>
+                        <td>123456789</td>
+                        <td>demo</td>
+                        <td>1</td>
+                    </tr>
+                </tbody>
+            </table>
+                    </div>
+        </div>
+
+<div class="alert_demo">
+    <h1>!! تنبيه</h1>
+    <span>ميزه اضافة الموظف متاحه فقط في النسخه الكامله </span>
+    <button id="ok_demo">تاكيد</button>
+</div>
+
+            <div class="alert5">
+                <h2>!! تنبيه</h2>
+                <span>يجب تعبئه اسم الموظف والرقم القومي</span>
+                <button id="done5">تاكيد</button>
+            </div>
+
+
+<div class="contact-demo3" id="contact-demo3">
+    <div class="contact-demo3-card">
+
+        <h2> مرحبًا بك في صفحة الموظفين (نسخة تجريبية)</h2>
+
+        <p>فكرة صفحة الموظفين:</p>
+
+        <ul>
+            <li>
+                <span> اسم الموظف--</span>
+                <span> الرقم القومي--</span>
+                <span> رقم الجوال--</span>
+                <span> المسمى الوظيفي--</span>
+                <span> الراتب--</span>
+                <span> ساعات العمل--</span>
+                <span> أيام الإجازة--</span>
+                <span> تاريخ التوظيف--</span>
+                <span> مكان الإقامة--</span>
+                <span> سعر الساعة الإضافية--</span>
+                <span> المكافآت--</span>
+                <span> الخصم</span>
+            </li>
+        </ul>
+
+        <p> نظام الحساب:</p>
+
+        <ul>
+            <li>
+                <span> يتم حساب الراتب الأساسي</span>
+                <span>في حال وجود ساعات اضافية يتم</span>
+                <span> إضافة الساعات الإضافية إلى الراتب و في حال وجود مكافات يتم اضافة المكافات الى الراتب وفي حال وجود اي خصم بسبب تاخير او سبب اخر يتم خصم من الراتب ايضا والنتايج = صافي الراتب  </span>
+            </li>
+        </ul>
+
+        <p> إحصائيات الصفحة:</p>
+
+        <ul>
+            <li>
+                <span> عدد الموظفين يزيد تلقائيًا عند إضافة موظف جديد</span>
+                <span> إجمالي الرواتب = مجموع رواتب جميع الموظفين</span>
+            </li>
+        </ul>
+
+        <button id="close_Demo3">فهمت، تابع النسخة التجريبية 🚀</button>
+          <div class="conect">
+            <span>للتواصل</span>
+            <a href="https://wa.me/201093143764" target="_blank">WhatsApp</a>
+            </div>
+    </div>
+</div>
+
+<div class="alert_demo6">
+    <h1>!! تنبيه</h1>
+    <span>ميزه البحث عن طريق اسم الموظف او الرقم القومي او تاريخ التوظيف او المسمى الوظيفي متاحه فقط في النسخه الكامله </span>
+    <button id="ok_demo6">تاكيد</button>
+</div>
+<div class="alert_demo">
+    <h1>!! تنبيه</h1>
+    <span>ميزه الحفظ متاحه فقط في النسخه الكامله </span>
+    <button id="ok_demo">تاكيد</button>
+</div>
+
+<div class="alert_demo4">
+    <h1>!! تنبيه</h1>
+    <span>ميزه التعديل متاحه فقط في النسخه الكامله </span>
+    <button id="ok_demo4">تاكيد</button>
+</div>
+
+<div class="alert_demo5">
+    <h1>!! تنبيه</h1>
+    <span>ميزه الحذف متاحه فقط في النسخه الكامله </span>
+    <button id="ok_demo5">تاكيد</button>
+    
+</div>
+        </div>
+        <script src="index9.js"></script>
+    </body>
+    </html>
